@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace beadando
+namespace legkori_retegek
 {
     internal class Legkor
     {

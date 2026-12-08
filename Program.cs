@@ -1,6 +1,6 @@
 ﻿using System.Globalization;
 
-namespace beadando
+namespace legkori_retegek
 {
     internal class Program
     {
