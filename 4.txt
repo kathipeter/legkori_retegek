@@ -1,0 +1,4 @@
+zzzzzzzzzzzzzzzzzzzzzzzzzzzz
+x 0.6
+z 2
+s 2
