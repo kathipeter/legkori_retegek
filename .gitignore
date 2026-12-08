@@ -1,0 +1,23 @@
+# Visual Studio / .NET build output
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache and user files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Test and coverage results
+TestResults/
+[Cc]overage/
+*.coverage
+*.coveragexml
+
+# NuGet / packages
+packages/
+*.nupkg
+*.snupkg
